@@ -6,7 +6,7 @@
 
 بعمل برامج مجانية وأدوات وشروحات ذكاء اصطناعي بالعربي لصناع المحتوى.
 
-**[jimmi Skills](https://github.com/mohameddfh/jimmi-skills)**: برنامج مجاني لـ Windows بيدور على مهارات الذكاء الاصطناعي ويثبتها في Claude Code وCodex وClaude وChatGPT.
+برنامج **[jimmi Skills](https://github.com/mohameddfh/jimmi-skills)** مجاني على Windows، بيدور على مهارات الذكاء الاصطناعي ويثبتها في Claude Code وCodex وClaude وChatGPT.
 <br>[حمله من Microsoft Store](https://apps.microsoft.com/detail/9MXMP2NZDFV0) · [صفحة البرنامج](https://jimmmi.com/jimmi-skills/) · [الدليل](https://jimmmi.com/jimmi-skills-docs/)
 
 </div>
